@@ -2,125 +2,130 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مكتبة النجاح | أفوه - الواسطى</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة النجاح</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
-body{background:linear-gradient(135deg,#3a0000,#8b0000,#c81e1e);color:#fff;overflow-x:hidden}
-header{padding:20px;text-align:center}
-.logo{font-size:46px;font-weight:900;color:#fff;text-shadow:0 0 20px #FFD700,0 10px 30px rgba(0,0,0,.5)}
-.subtitle{font-size:18px;color:#ffe5e5}
-.marquee{background:#FFD700;color:#8b0000;padding:8px;font-weight:900;text-align:center;white-space:nowrap;overflow:hidden}
-.hero{max-width:1050px;margin:20px auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:25px;padding:30px;text-align:center;backdrop-filter:blur(10px);box-shadow:0 20px 50px rgba(0,0,0,.4)}
-.hero h1{font-size:32px;line-height:1.4}.hero h1 span{color:#FFD700}
-.hero p{margin-top:10px;color:#eee;font-size:17px}
-.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
-.badge{background:#fff;color:#c81e1e;padding:8px 16px;border-radius:50px;font-weight:800}
-.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:20px}
-.card{width:300px;background:#fff;color:#111;border-radius:20px;padding:20px;text-align:center;transition:.5s;box-shadow:0 15px 30px rgba(0,0,0,.4);position:relative;padding-bottom:55px}
-.card:hover{transform:perspective(800px) rotateY(8deg) translateY(-10px) scale(1.03)}
-.card .emoji{font-size:60px}.card h3{font-size:22px;margin:10px 0}.card p{font-size:15px;color:#444;line-height:1.6}
-.card .price{position:absolute;bottom:0;right:0;left:0;background:#c81e1e;color:#fff;padding:10px;font-weight:900;border-radius:0 0 20px 20px}
-.section{max-width:1050px;margin:20px auto;background:#fff;color:#111;border-radius:25px;padding:25px}
-.section h2{text-align:center;font-size:27px;margin-bottom:5px;color:#c81e1e}
-.section .sub{text-align:center;color:#666;margin-bottom:20px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.g-item{border-radius:15px;overflow:hidden;box-shadow:0 10px 20px rgba(0,0,0,.2);transition:.4s;background:#f8f8f8}
-.g-item:hover{transform:scale(1.05) rotate(-1deg)}
-.g-item img{width:100%;height:200px;object-fit:cover;display:block}
-.g-item div{padding:12px;text-align:center}
-.g-item b{font-size:17px}.g-item p{color:#c81e1e;font-weight:900;margin-top:4px}
-.prices{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.price-box{border:2px solid #eee;border-radius:15px;padding:15px;display:flex;justify-content:space-between;align-items:center}
-.price-box b{font-size:17px}.price-box span{background:#c81e1e;color:#fff;padding:6px 12px;border-radius:20px;font-weight:900}
-.reviews{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
-.review{width:300px;background:#FFF1F1;border:1px solid #FFB3B3;border-radius:15px;padding:15px;text-align:center}
-.review .stars{color:#FFB300;font-size:20px}
-.location{background:#FFD700;color:#8b0000;text-align:center;padding:22px;border-radius:20px;margin:20px auto;max-width:1050px}
-.btns{position:fixed;bottom:20px;left:20px;right:20px;display:flex;gap:10px;justify-content:center;z-index:99}
-.btn{padding:14px 22px;border-radius:50px;font-weight:900;text-decoration:none;font-size:17px;box-shadow:0 10px 25px rgba(0,0,0,.5);text-align:center;flex:1;max-width:320px}
-.whats{background:#25D366;color:#fff}.call{background:#fff;color:#c81e1e}
-footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-bottom:90px}
-@media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}.logo{font-size:34px}.hero h1{font-size:24px}}
-
-/* رسالة ترحيبية صغيرة 3D */
-.welcome-3d{position:fixed;top:15px;left:50%;transform:translateX(-50%) perspective(600px) rotateX(10deg);z-index:999;background:linear-gradient(145deg,#fff,#ffe5e5);color:#c81e1e;padding:12px 28px;border-radius:50px;font-size:20px;font-weight:900;box-shadow:0 10px 0 #7a0000, 0 20px 30px rgba(0,0,0,.5);animation:welcomeIn 0.7s ease, float3d 1.2s ease-in-out infinite alternate, hideWelcome 0.5s ease 4s forwards;white-space:nowrap;border:2px solid #FFD700}
-@keyframes welcomeIn{from{top:-80px;opacity:0}to{top:15px;opacity:1}}
-@keyframes float3d{from{transform:translateX(-50%) perspective(600px) rotateX(10deg) translateY(0)}to{transform:translateX(-50%) perspective(600px) rotateX(10deg) translateY(-6px)}}
-@keyframes hideWelcome{to{opacity:0;top:-80px;visibility:hidden}}
+*{box-sizing:border-box;font-family:Tahoma}
+body{margin:0;background:#fff8ec;color:#222}
+header{background:linear-gradient(135deg,#c00000,#ffcc00);color:#fff;text-align:center;padding:30px 10px}
+header h1{margin:0;font-size:38px;text-shadow:0 4px 0 rgba(0,0,0,.3)}
+.welcome{background:linear-gradient(145deg,#fff,#ffe9a8);color:#c00000;padding:18px;border-radius:20px;font-weight:bold;max-width:700px;margin:20px auto;line-height:1.9;font-size:18px;box-shadow:0 10px 0 #a80000,0 20px 30px rgba(0,0,0,.3);transform:perspective(800px) rotateX(8deg);border:3px solid #ffcc00}
+.wa{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:bold;box-shadow:0 5px 0 #128c4a}
+.search{max-width:600px;margin:18px auto;text-align:center}
+.search input{width:90%;padding:13px;border-radius:25px;border:2px solid #c00000;font-size:16px}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:10px}
+.tabs button{padding:12px 20px;border:none;border-radius:25px;background:#c00000;color:#fff;font-weight:bold;cursor:pointer}
+.tabs button.active{background:#ffcc00;color:#000}
+.grade{max-width:1100px;margin:auto;padding:10px}
+.grade h2{border-right:6px solid #c00000;padding-right:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:2px solid #ffcc00;border-radius:18px;padding:14px;box-shadow:0 8px 20px rgba(0,0,0,.12);transition:.2s;text-align:center;transform-style:preserve-3d}
+.card:hover{transform:translateY(-10px) rotateX(10deg) rotateY(-10deg) scale(1.03);box-shadow:0 20px 30px rgba(0,0,0,.25)}
+.card h3{margin:5px 0;color:#c00000}
+.card .series{color:#666;font-size:14px}
+.price{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.price a{background:#c00000;color:#fff;text-decoration:none;padding:9px 12px;border-radius:20px;font-weight:bold;font-size:13px}
+footer{text-align:center;padding:25px;background:#222;color:#fff}
+.float{position:fixed;bottom:18px;left:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:bold;z-index:99}
 </style>
 </head>
 <body>
-
-<!-- رسالة ترحيبية صغيرة 3D -->
-<div class="welcome-3d">👋 أهلا بيكم في مكتبة النجاح ❤️</div>
-
 <header>
-<div class="logo">📚 مكتبة النجاح</div>
-<div class="subtitle">قرية أفوه - مركز الواسطى - بني سويف</div>
+<h1>📚 مكتبة النجاح</h1>
+<div class="welcome">أهلاً بيك في مكتبة النجاح ❤️<br>هنا هتلاقي كل الكشاكيل والكتب الخارجية لكل السنين، بأحسن سعر<br>اختار السنة بتاعتك، واختار الكتاب، ودوس على السعر وهيوصلك واتساب على طول</div>
+<a class="wa" href="https://wa.me/201102357384">اطلب واتساب 01102357384</a>
 </header>
-<div class="marquee">🔥 أسعار ممتازة 🔥 طباعة على أجمل وجه 🔥 خصم للطلاب 🔥 بجانب المدرسة الإعدادية في أفوه 🔥</div>
-
-<div class="hero">
-<h1>كل اللي محتاجه للدراسة و الشغل <br><span>في مكان واحد و بأسعار ممتازة</span></h1>
-<p>طباعة على أجمل وجه - تصوير - أدوات مدرسية - مستلزمات مكتبية - خدمات طلاب</p>
-<div class="badges"><span class="badge">✅ أسعار ممتازة</span><span class="badge">🖨️ طباعة فاخرة</span><span class="badge">⚡ تسليم سريع</span><span class="badge">📍 جنب المدرسة الإعدادية</span></div>
-</div>
-
-<div class="cards">
-<div class="card"><div class="emoji">🖨️</div><h3>طباعة و تصوير</h3><p>طباعة أبيض و أسود و ألوان، مذكرات، ملازم، أبحاث، CV، و طباعة صور</p><div class="price">اطبع و وفر - خصم للكميات</div></div>
-<div class="card"><div class="emoji">✏️</div><h3>أدوات مدرسية</h3><p>كشاكيل، كراسات، أقلام، ألوان، شنط، و كل مستلزمات المدرسة</p><div class="price">تشكيلة كاملة و أسعار الجملة</div></div>
-<div class="card"><div class="emoji">🎨</div><h3>تصميم و خدمات</h3><p>تصميم أغلفة مذكرات، بوسترات، دعوات أفراح، كروت، و طباعة صور</p><div class="price">تصميم مجاني مع الطباعة</div></div>
-</div>
-
-<div class="section">
-<h2>📒 تشكيلة الكشاكيل و الكراسات</h2>
-<p class="sub">أجود الخامات - ورق نضيف مش بيشف - أغلفة تحفة</p>
-<div class="gallery">
-<div class="g-item"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600"><div><b>كشكول سلك كبير 100 ورقة</b><p>سعر ممتاز 💥</p></div></div>
-<div class="g-item"><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?w=600"><div><b>كراسة انجليزي / عربي</b><p>خامة فاخرة ✏️</p></div></div>
-<div class="g-item"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=600"><div><b>كشكول رسم و ألوان</b><p>للأطفال و الكبار 🎨</p></div></div>
-<div class="g-item"><img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600"><div><b>أقلام و أدوات مكتبية</b><p>كل الماركات 🖊️</p></div></div>
-<div class="g-item"><img src="https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?w=600"><div><b>كشاكيل أشكال تحفة</b><p>أشكال جديدة 🔥</p></div></div>
-<div class="g-item"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"><div><b>مستلزمات المذاكرة</b><p>كل حاجة في مكان واحد 📚</p></div></div>
-</div>
-</div>
-
-<div class="section">
-<h2>💰 قايمة الأسعار - أسعارنا ممتازة</h2>
-<p class="sub">الأسعار دي استرشادية، كلمينا على الواتساب و هنعملك أحسن سعر</p>
-<div class="prices">
-<div class="price-box"><b>🖨️ تصوير ورقة وش واحد</b><span>سعر ممتاز</span></div>
-<div class="price-box"><b>🖨️ طباعة ألوان</b><span>جودة عالية</span></div>
-<div class="price-box"><b>📒 كشكول سلك 60 ورقة</b><span>أرخص سعر</span></div>
-<div class="price-box"><b>📒 كشكول سلك 100 ورقة</b><span>خصم خاص</span></div>
-<div class="price-box"><b>✏️ علبة أقلام جاف</b><span>جملة</span></div>
-<div class="price-box"><b>🎨 طباعة صورة 4x6</b><span>على أجمل وجه</span></div>
-</div>
-<p style="text-align:center;margin-top:15px;color:#c81e1e;font-weight:800">⚡ اطلب على الواتساب و تعالى استلم على طول، و لو كمية كبيرة ليك خصم أكبر ⚡</p>
-</div>
-
-<div class="section">
-<h2>⭐ أهالي أفوه بيقولوا ايه؟</h2>
-<div class="reviews">
-<div class="review"><div class="stars">⭐⭐⭐⭐⭐</div><p>"أحسن مكتبة في أفوه، طباعتهم نضيفة و أسعارهم حلوة"</p><b>- أم أحمد</b></div>
-<div class="review"><div class="stars">⭐⭐⭐⭐⭐</div><p>"بجيب كل حاجة أولادي من عندهم، جنب المدرسة على طول"</p><b>- أبو محمود</b></div>
-<div class="review"><div class="stars">⭐⭐⭐⭐⭐</div><p>"طبعت المذكرة عندهم طلعت تحفة و أرخص من الواسطى"</p><b>- طالب ثانوي</b></div>
-</div>
-</div>
-
-<div class="location">
-<h2>📍 العنوان</h2>
-<p style="font-size:19px;font-weight:800;margin-top:8px">قرية أفوه - مركز الواسطى - بني سويف<br>بجانب المدرسة الإعدادية مباشرة</p>
-<p style="margin-top:10px;font-weight:700">مواعيد العمل: من 8 صباحا لـ 11 مساءا - كل يوم | 📞 01102357384</p>
-</div>
-
-<div class="btns">
-<a class="btn whats" href="https://wa.me/201102357384?text=السلام%20عليكم%20مكتبة%20النجاح%20عايز%20اطلب" target="_blank">💬 واتساب</a>
-<a class="btn call" href="tel:01102357384">📞 اتصل بينا</a>
-</div>
-
-<footer>© 2026 مكتبة النجاح - أفوه | صُمم بحب لخدمة أهل القرية</footer>
+<div class="search"><input id="q" oninput="filter()" placeholder="ابحث باسم المادة أو السلسلة..."></div>
+<div class="tabs" id="tabs"></div>
+<div class="grade" id="list"></div>
+<footer>مكتبة النجاح - واتساب 01102357384</footer>
+<a class="float" href="https://wa.me/201102357384">واتساب 💬</a>
+<script>
+const WA="https://wa.me/201102357384?text="+encodeURIComponent("أهلاً بيك في مكتبة النجاح ❤️ عايز اطلب: ");
+const D=[
+["1ب","الأبرار","قواعد نحوية",75,50],["1ب","الأبرار","لغة عربية قواعد",45,35],
+["1ب","الأستاذ","رياضة",120,75],["1ب","الأستاذ","لغة عربية",120,75],
+["1ب","الأضواء","جيم",100,70],["1ب","الأضواء","رياضة",100,65],["1ب","الأضواء","لغة عربية",110,70],
+["1ب","البداية","لغة عربية",110,70],["1ب","الشاطر","لغة عربية",110,70],
+["1ب","المعاصر","انجليزي",105,70],["1ب","المعاصر","رياضة",110,70],["1ب","المعاصر","ماث",140,100],
+["1ب","بت باي بت","انجليزي",105,65],
+["1ب","سلاح التلميذ","انجليزي",105,75],["1ب","سلاح التلميذ","رياضة",105,70],["1ب","سلاح التلميذ","لغة عربية",100,65],
+["1ب","قطر الندى","رياضة",90,65],["1ب","قطر الندى","لغة عربية",100,70],
+["2ب","الأبرار","قواعد نحوية",75,50],["2ب","الأستاذ","رياضة",120,75],["2ب","الأستاذ","لغة عربية",110,70],
+["2ب","الأضواء","جيم",95,65],["2ب","الأضواء","رياضة",110,70],["2ب","الأضواء","لغة عربية",100,70],
+["2ب","البداية","لغة عربية",110,70],["2ب","التأسيس السليم","رياضة",100,65],["2ب","الشاطر","لغة عربية",90,60],
+["2ب","المعاصر","انجليزي",100,65],["2ب","بت باي بت","انجليزي",90,60],
+["2ب","سلاح التلميذ","انجليزي",105,70],["2ب","سلاح التلميذ","رياضة",105,70],["2ب","سلاح التلميذ","لغة عربية",95,60],
+["2ب","قطر الندى","رياضة",95,65],["2ب","قطر الندى","لغة عربية",100,65],
+["3ب","الأبرار","قواعد نحوية",75,50],["3ب","الأستاذ","لغة عربية",140,100],
+["3ب","الأضواء","جيم",110,70],["3ب","الأضواء","رياضة",100,70],["3ب","الأضواء","لغة عربية",105,75],
+["3ب","البداية","لغة عربية",110,70],["3ب","الشاطر","لغة عربية",85,60],["3ب","المعاصر","انجليزي",120,75],
+["3ب","بت باي بت","انجليزي",110,70],
+["3ب","سلاح التلميذ","انجليزي",120,75],["3ب","سلاح التلميذ","رياضة",105,70],["3ب","سلاح التلميذ","لغة عربية",110,70],
+["3ب","قطر الندى","لغة عربية",110,70],
+["4ب","الأستاذ","رياضة",120,75],["4ب","الأضواء","جيم",100,65],["4ب","الأضواء","دراسات",105,70],["4ب","الأضواء","علوم",110,70],["4ب","الأضواء","رياضة",100,65],["4ب","الأضواء","عربي",110,75],
+["4ب","الامتحان","دراسات",110,70],["4ب","الامتحان","عربي",140,100],["4ب","الشاطر","رياضة",110,70],
+["4ب","المعاصر","انجليزي",110,70],["4ب","المعاصر","ماث",150,100],
+["4ب","سلاح التلميذ","انجليزي",120,75],["4ب","سلاح التلميذ","دراسات",110,70],["4ب","سلاح التلميذ","علوم",90,60],["4ب","سلاح التلميذ","رياضة",120,75],["4ب","سلاح التلميذ","عربي",120,75],
+["4ب","قطر الندى","انجليزي",95,65],["4ب","قطر الندى","رياضة",100,60],["4ب","قطر الندى","عربي",110,70],
+["5ب","الأستاذ","عربي",140,90],["5ب","الأضواء","جيم",110,70],["5ب","الأضواء","دراسات",95,65],["5ب","الأضواء","علوم",110,70],["5ب","الأضواء","رياضة",95,65],["5ب","الأضواء","عربي",110,75],
+["5ب","المعاصر","انجليزي",110,70],["5ب","المعاصر","ساينس",125,75],
+["5ب","سلاح التلميذ","دراسات",110,70],["5ب","سلاح التلميذ","رياضة",110,70],["5ب","سلاح التلميذ","علوم",90,60],["5ب","سلاح التلميذ","عربي",120,75],
+["5ب","قطر الندى","انجليزي",95,65],["5ب","قطر الندى","عربي",120,75],
+["6ب","الأضواء","جيم",105,70],["6ب","الأضواء","دراسات",110,70],["6ب","الأضواء","علوم",110,70],["6ب","الأضواء","رياضة",105,70],["6ب","الأضواء","عربي",110,75],
+["6ب","التأسيس السليم","دراسات",110,70],["6ب","التأسيس السليم","عربي",110,70],
+["6ب","المعاصر","انجليزي",110,70],["6ب","المعاصر","ساينس",125,75],["6ب","المعاصر","ماث",160,110],["6ب","بت باي بت","انجليزي",110,70],
+["6ب","سلاح التلميذ","دراسات",110,75],["6ب","سلاح التلميذ","رياضة",110,70],["6ب","سلاح التلميذ","علوم",90,60],["6ب","سلاح التلميذ","كمبيوتر",60,40],["6ب","سلاح التلميذ","عربي",120,75],
+["6ب","قطر الندى","انجليزي",110,70],["6ب","قطر الندى","عربي",130,80],
+["1ع","الأضواء","جيم",140,100],["1ع","الأضواء","دراسات",130,90],["1ع","الأضواء","رياضة",145,95],["1ع","الأضواء","علوم",170,120],["1ع","الأضواء","عربي",150,100],
+["1ع","الامتحان","دراسات",150,100],["1ع","الامتحان","علوم",170,120],["1ع","الامتحان","عربي",140,100],
+["1ع","المرشد","أصول دين",90,60],["1ع","المرشد","فقه",60,40],["1ع","المرشد","عربي",120,75],
+["1ع","المعاصر","انجليزي",170,110],["1ع","المعاصر","رياضة",160,110],
+["1ع","سلاح التلميذ","رياضة",150,100],["1ع","سلاح التلميذ","عربي",150,100],
+["2ع","الأضواء","جيم",150,105],["2ع","الأضواء","دراسات",130,90],["2ع","الأضواء","رياضة",150,100],["2ع","الأضواء","علوم",130,90],["2ع","الأضواء","عربي",140,95],
+["2ع","الامتحان","دراسات",150,100],["2ع","الامتحان","علوم",170,110],["2ع","الامتحان","عربي",150,100],
+["2ع","المرشد","أصول دين",100,70],["2ع","المرشد","فقه",60,40],["2ع","المرشد","عربي",130,80],
+["2ع","المعاصر","انجليزي",170,110],["2ع","المعاصر","رياضة",170,110],["2ع","سلاح التلميذ","عربي",150,100],
+["3ع","الأضواء","جيم",150,105],["3ع","الأضواء","رياضة",150,100],["3ع","الأضواء","علوم",155,100],["3ع","الأضواء","عربي",155,100],
+["3ع","الامتحان","دراسات",170,110],["3ع","الامتحان","علوم",155,100],["3ع","الامتحان","عربي",155,100],
+["3ع","المرشد","عربي",130,80],["3ع","المعاصر","رياضة",130,90],["3ع","المعاصر","انجليزي",155,110],
+["1ث","الأضواء","علوم متكاملة",140,90],["1ث","الأضواء","عربي",155,100],
+["1ث","الامتحان","تاريخ",100,65],["1ث","الامتحان","علوم متكاملة",140,90],["1ث","الامتحان","فلسفة",120,80],["1ث","الامتحان","عربي",180,120],
+["2ث","التفوق","علوم متكاملة",120,80],
+["2ث","المرشد","أدب",100,65],["2ث","المرشد","توحيد",60,45],["2ث","المرشد","بلاغة",80,45],["2ث","المرشد","تفسير",80,50],["2ث","المرشد","حديث",80,50],["2ث","المرشد","صرف",75,45],["2ث","المرشد","فقه شافعي",75,45],["2ث","المرشد","نحو",120,75],
+["2ث","المعاصر","رياضة",150,110],["2ث","المعاصر","انجليزي",170,110],["2ث","ميرسي","فرنساوي",95,60],
+["2ث","بكالوريا","الأضواء جيم",170,110],["2ث","بكالوريا","عربي",190,130],["2ث","بكالوريا","الامتحان عربي",270,145],["2ث","بكالوريا","العمالقة انجليزي",130,90],["2ث","بكالوريا","ميرسي فرنساوي",120,80],
+["3ث","أفوجادرو","حل كيمياء",210,150],["3ث","أفوجادرو","كيمياء شرح",125,80],
+["3ث","الأضواء","جيم",170,110],["3ث","الأضواء","عربي أسئلة",190,130],["3ث","الأضواء","نحو",130,90],["3ث","الأضواء","عربي شرح",130,90],
+["3ث","الامتحان","أحياء أسئلة",190,120],["3ث","الامتحان","أحياء شرح",120,80],["3ث","الامتحان","تاريخ أسئلة",130,90],["3ث","الامتحان","تاريخ شرح",125,90],["3ث","الامتحان","جغرافيا أسئلة",130,90],["3ث","الامتحان","جغرافيا شرح",90,60],["3ث","الامتحان","فيزياء أسئلة",210,150],["3ث","الامتحان","فيزياء شرح",120,80],["3ث","الامتحان","كيمياء أسئلة",210,150],["3ث","الامتحان","كيمياء شرح",170,110],["3ث","الامتحان","عربي أسئلة",300,165],["3ث","الامتحان","عربي شرح",130,90],
+["3ث","الأيزو","كيمياء أسئلة",155,105],
+["3ث","التفوق","أحياء",170,110],["3ث","التفوق","أحياء شرح",180,120],["3ث","التفوق","فيزياء أسئلة",270,170],["3ث","التفوق","كيمياء أسئلة",285,180],
+["3ث","الدليل","أحياء",165,110],["3ث","العمالقة","انجليزي",200,120]
+];
+let cur="الكل";
+let grades=["الكل","1ب","2ب","3ب","4ب","5ب","6ب","1ع","2ع","3ع","1ث","2ث","3ث"];
+let tabs=document.getElementById("tabs");
+grades.forEach(g=>{
+ let b=document.createElement("button"); b.textContent=g=="الكل"?"الكل":g;
+ b.onclick=()=>{cur=g; document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active")); b.classList.add("active"); render(); };
+ if(g=="الكل") b.classList.add("active");
+ tabs.appendChild(b);
+});
+function render(){
+ let q=(document.getElementById("q").value||"").trim();
+ let html=""; let groups={};
+ D.forEach(d=>{ if(cur!="الكل" && d[0]!=cur) return; if(q && !(d[1]+d[2]+d[0]).includes(q)) return; (groups[d[0]]=groups[d[0]]||[]).push(d); });
+ for(let g in groups){
+  html+=`<h2>${g}</h2><div class="grid">`;
+  groups[g].forEach(d=>{
+   html+=`<div class="card"><h3>${d[2]}</h3><div class="series">${d[1]}</div><div class="price"><a href="${WA}${encodeURIComponent(d[0]+" - "+d[1]+" - "+d[2]+" طولي")}">طولي<br>${d[3]} ج</a><a href="${WA}${encodeURIComponent(d[0]+" - "+d[1]+" - "+d[2]+" عرضي")}">عرضي<br>${d[4]} ج</a></div></div>`;
+  });
+  html+=`</div>`;
+ }
+ document.getElementById("list").innerHTML=html||"<p style='text-align:center'>مفيش نتيجة</p>";
+}
+function filter(){render();}
+render();
+</script>
 </body>
-  </html>
+</html>
