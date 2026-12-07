@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة النجاح | أفوه - الواسطى</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+body{background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;overflow-x:hidden}
+header{padding:20px;text-align:center}
+.logo{font-size:46px;font-weight:900;color:#FFD700;text-shadow:0 0 20px #FFD700,0 10px 30px rgba(0,0,0,.5)}
+.subtitle{font-size:18px;color:#ddd}
+.marquee{background:#FFD700;color:#111;padding:8px;font-weight:900;text-align:center;white-space:nowrap;overflow:hidden}
+.hero{max-width:1050px;margin:20px auto;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:25px;padding:30px;text-align:center;backdrop-filter:blur(10px);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.hero h1{font-size:32px;line-height:1.4}.hero h1 span{color:#FFD700}
+.hero p{margin-top:10px;color:#eee;font-size:17px}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.badge{background:#FFD700;color:#111;padding:8px 16px;border-radius:50px;font-weight:800}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:20px}
+.card{width:300px;background:linear-gradient(145deg,#fff,#e6e6e6);color:#111;border-radius:20px;padding:20px;text-align:center;transition:.5s;box-shadow:0 15px 30px rgba(0,0,0,.4);position:relative;padding-bottom:55px}
+.card:hover{transform:perspective(800px) rotateY(8deg) translateY(-10px) scale(1.03)}
+.card .emoji{font-size:60px}.card h3{font-size:22px;margin:10px 0}.card p{font-size:15px;color:#444;line-height:1.6}
+.card .price{position:absolute;bottom:0;right:0;left:0;background:#111;color:#FFD700;padding:10px;font-weight:900;border-radius:0 0 20px 20px}
+.section{max-width:1050px;margin:20px auto;background:#fff;color:#111;border-radius:25px;padding:25px}
+.section h2{text-align:center;font-size:27px;margin-bottom:5px}
+.section .sub{text-align:center;color:#666;margin-bottom:20px}
+/* صور كشاكيل */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.g-item{border-radius:15px;overflow:hidden;box-shadow:0 10px 20px rgba(0,0,0,.2);transition:.4s;background:#f8f8f8}
+.g-item:hover{transform:scale(1.05) rotate(-1deg)}
+.g-item img{width:100%;height:200px;object-fit:cover;display:block}
+.g-item div{padding:12px;text-align:center}
+.g-item b{font-size:17px}.g-item p{color:#FF6B00;font-weight:900;margin-top:4px}
+/* اسعار */
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.price-box{border:2px solid #eee;border-radius:15px;padding:15px;display:flex;justify-content:space-between;align-items:center}
+.price-box b{font-size:17px}.price-box span{background:#302b63;color:#fff;padding:6px 12px;border-radius:20px;font-weight:900}
+.reviews{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
+.review{width:300px;background:#FFF8E1;border:1px solid #FFE082;border-radius:15px;padding:15px;text-align:center}
+.review .stars{color:#FFB300;font-size:20px}
+.location{background:#FFD700;color:#111;text-align:center;padding:22px;border-radius:20px;margin:20px auto;max-width:1050px}
+.btns{position:fixed;bottom:20px;left:20px;right:20px;display:flex;gap:10px;justify-content:center;z-index:99}
+.btn{padding:14px 22px;border-radius:50px;font-weight:900;text-decoration:none;font-size:17px;box-shadow:0 10px 25px rgba(0,0,0,.5);text-align:center;flex:1;max-width:320px}
+.whats{background:#25D366;color:#fff}.call{background:#fff;color:#111}
+footer{text-align:center;padding:20px;color:#bbb;font-size:14px;padding-bottom:90px}
+@media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}.logo{font-size:34px}.hero h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">📚 مكتبة النجاح</div>
+<div class="subtitle">قرية أفوه - مركز الواسطى - بني سويف</div>
+</header>
+<div class="marquee">🔥 أسعار ممتازة 🔥 طباعة على أجمل وجه 🔥 خصم للطلاب 🔥 بجانب المدرسة الإعدادية في أفوه 🔥</div>
+
+<div class="hero">
+<h1>كل اللي محتاجه للدراسة و الشغل <br><span>في مكان واحد و بأسعار ممتازة</span></h1>
+<p>طباعة على أجمل وجه - تصوير - أدوات مدرسية - مستلزمات مكتبية - خدمات طلاب</p>
+<div class="badges"><span class="badge">✅ أسعار ممتازة</span><span class="badge">🖨️ طباعة فاخرة</span><span class="badge">⚡ تسليم سريع</span><span class="badge">📍 جنب المدرسة الإعدادية</span></div>
+</div>
+
+<div class="cards">
+<div class="card"><div class="emoji">🖨️</div><h3>طباعة و تصوير 3D</h3><p>طباعة أبيض و أسود و ألوان، مذكرات، ملازم، أبحاث، CV، و طباعة صور</p><div class="price">اطبع و وفر - خصم للكميات</div></div>
+<div class="card"><div class="emoji">✏️</div><h3>أدوات مدرسية</h3><p>كشاكيل، كراسات، أقلام، ألوان، شنط، و كل مستلزمات المدرسة</p><div class="price">تشكيلة كاملة و أسعار الجملة</div></div>
+<div class="card"><div class="emoji">🎨</div><h3>تصميم و خدمات 2D</h3><p>تصميم أغلفة مذكرات، بوسترات، دعوات أفراح، كروت، و طباعة صور</p><div class="price">تصميم مجاني مع الطباعة</div></div>
+</div>
+
+<div class="section">
+<h2>📒 تشكيلة الكشاكيل و الكراسات</h2>
+<p class="sub">أجود الخامات - ورق نضيف مش بيشف - أغلفة 3D تحفة</p>
+<div class="gallery">
+<div class="g-item"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600"><div><b>كشكول سلك كبير 100 ورقة</b><p>سعر ممتاز 💥</p></div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?w=600"><div><b>كراسة انجليزي / عربي</b><p>خامة فاخرة ✏️</p></div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=600"><div><b>كشكول رسم و ألوان</b><p>للأطفال و الكبار 🎨</p></div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600"><div><b>أقلام و أدوات مكتبية</b><p>كل الماركات 🖊️</p></div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?w=600"><div><b>كشاكيل 3D أشكال تحفة</b><p>أشكال جديدة 🔥</p></div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"><div><b>مستلزمات المذاكرة</b><p>كل حاجة في مكان واحد 📚</p></div></div>
+</div>
+</div>
+
+<div class="section">
+<h2>💰 قايمة الأسعار - أسعارنا ممتازة</h2>
+<p class="sub">الأسعار دي استرشادية، كلمينا على الواتساب و هنعملك أحسن سعر</p>
+<div class="prices">
+<div class="price-box"><b>🖨️ تصوير ورقة وش واحد</b><span>سعر ممتاز</span></div>
+<div class="price-box"><b>🖨️ طباعة ألوان</b><span>جودة عالية</span></div>
+<div class="price-box"><b>📒 كشكول سلك 60 ورقة</b><span>أرخص سعر</span></div>
+<div class="price-box"><b>📒 كشكول سلك 100 ورقة</b><span>خصم خاص</span></div>
+<div class="price-box"><b>✏️ علبة أقلام جاف</b><span>جملة</span></div>
+<div class="price-box"><b>🎨 طباعة صورة 4x6</b><span>على أجمل وجه</span></div>
+</div>
+<p style="text-align:center;margin-top:15px;color:#302b63;font-weight:800">⚡ اطلب على الواتساب و تعالى استلم على طول، و لو كمية كبيرة ليك خصم أكبر ⚡</p>
+</div>
+
+<div class="section">
+<h2>⭐ أهالي أفوه بيقولوا ايه؟</h2>
+<div class="reviews">
+<div class="review"><div class="stars">⭐⭐⭐⭐⭐</div><p>"أحسن مكتبة في أفوه، طباعتهم نضيفة و أسعارهم حلوة"</p><b>- أم أحمد</b></div>
+<div class="review"><div class="stars">⭐⭐⭐⭐⭐</div><p>"بجيب كل حاجة أولادي من عندهم، جنب المدرسة على طول"</p><b>- أبو محمود</b></div>
+<div class="review"><div class="stars">⭐⭐⭐⭐⭐</div><p>"طبعت المذكرة عندهم طلعت تحفة و أرخص من الواسطى"</p><b>- طالب ثانوي</b></div>
+</div>
+</div>
+
+<div class="location">
+<h2>📍 العنوان</h2>
+<p style="font-size:19px;font-weight:800;margin-top:8px">قرية أفوه - مركز الواسطى - بني سويف<br>بجانب المدرسة الإعدادية مباشرة</p>
+<p style="margin-top:10px;font-weight:700">مواعيد العمل: من 8 صباحا لـ 11 مساءا - كل يوم | 📞 01102357838</p>
+</div>
+
+<div class="btns">
+<a class="btn whats" href="https://wa.me/201102357838?text=السلام%20عليكم%20مكتبة%20النجاح%20عايز%20اطلب" target="_blank">💬 واتساب</a>
+<a class="btn call" href="tel:01102357838">📞 اتصل بينا</a>
+</div>
+
+<footer>© 2026 مكتبة النجاح - أفوه | صُمم بحب لخدمة أهل القرية</footer>
+</body>
+  </html>
