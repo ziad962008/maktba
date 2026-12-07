@@ -2,47 +2,86 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مكتبة النجاح</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة النجاح | أفوه - الواسطى</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;font-family:Tahoma}
-body{margin:0;background:#fff8ec;color:#222}
-header{background:linear-gradient(135deg,#c00000,#ffcc00);color:#fff;text-align:center;padding:30px 10px}
-header h1{margin:0;font-size:38px;text-shadow:0 4px 0 rgba(0,0,0,.3)}
-.welcome{background:linear-gradient(145deg,#fff,#ffe9a8);color:#c00000;padding:18px;border-radius:20px;font-weight:bold;max-width:700px;margin:20px auto;line-height:1.9;font-size:18px;box-shadow:0 10px 0 #a80000,0 20px 30px rgba(0,0,0,.3);transform:perspective(800px) rotateX(8deg);border:3px solid #ffcc00}
-.wa{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:bold;box-shadow:0 5px 0 #128c4a}
-.search{max-width:600px;margin:18px auto;text-align:center}
-.search input{width:90%;padding:13px;border-radius:25px;border:2px solid #c00000;font-size:16px}
-.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:10px}
-.tabs button{padding:12px 20px;border:none;border-radius:25px;background:#c00000;color:#fff;font-weight:bold;cursor:pointer}
-.tabs button.active{background:#ffcc00;color:#000}
-.grade{max-width:1100px;margin:auto;padding:10px}
-.grade h2{border-right:6px solid #c00000;padding-right:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border:2px solid #ffcc00;border-radius:18px;padding:14px;box-shadow:0 8px 20px rgba(0,0,0,.12);transition:.2s;text-align:center;transform-style:preserve-3d}
-.card:hover{transform:translateY(-10px) rotateX(10deg) rotateY(-10deg) scale(1.03);box-shadow:0 20px 30px rgba(0,0,0,.25)}
-.card h3{margin:5px 0;color:#c00000}
-.card .series{color:#666;font-size:14px}
-.price{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
-.price a{background:#c00000;color:#fff;text-decoration:none;padding:9px 12px;border-radius:20px;font-weight:bold;font-size:13px}
-footer{text-align:center;padding:25px;background:#222;color:#fff}
-.float{position:fixed;bottom:18px;left:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:bold;z-index:99}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+body{background:linear-gradient(135deg,#3a0000,#8b0000,#c81e1e);color:#fff;overflow-x:hidden}
+header{padding:20px;text-align:center}
+.logo{font-size:46px;font-weight:900;color:#fff;text-shadow:0 0 20px #FFD700,0 10px 30px rgba(0,0,0,.5)}
+.subtitle{font-size:18px;color:#ffe5e5}
+.marquee{background:#FFD700;color:#8b0000;padding:8px;font-weight:900;text-align:center}
+.hero{max-width:1050px;margin:20px auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:25px;padding:30px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.hero h1{font-size:32px;line-height:1.4}.hero h1 span{color:#FFD700}
+.hero p{margin-top:10px;color:#eee;font-size:17px}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.badge{background:#fff;color:#c81e1e;padding:8px 16px;border-radius:50px;font-weight:800}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:20px}
+.card{width:300px;background:#fff;color:#111;border-radius:20px;padding:20px;text-align:center;transition:.5s;box-shadow:0 15px 30px rgba(0,0,0,.4);position:relative;padding-bottom:55px}
+.card:hover{transform:perspective(800px) rotateY(8deg) translateY(-10px) scale(1.03)}
+.card .emoji{font-size:60px}.card h3{font-size:22px;margin:10px 0}.card p{font-size:15px;color:#444;line-height:1.6}
+.card .price{position:absolute;bottom:0;right:0;left:0;background:#c81e1e;color:#fff;padding:10px;font-weight:900;border-radius:0 0 20px 20px}
+.section{max-width:1050px;margin:20px auto;background:#fff;color:#111;border-radius:25px;padding:25px}
+.section h2{text-align:center;font-size:27px;margin-bottom:5px;color:#c81e1e}
+.section .sub{text-align:center;color:#666;margin-bottom:20px}
+/* اقسام 3D */
+.sections{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin:15px 0}
+.sec-btn{width:210px;background:linear-gradient(145deg,#fff,#ffe9a8);border:3px solid #FFD700;border-radius:20px;padding:18px;text-align:center;cursor:pointer;box-shadow:0 10px 0 #7a0000,0 15px 25px rgba(0,0,0,.3);transform:perspective(800px) rotateX(8deg);transition:.3s}
+.sec-btn:hover{transform:perspective(800px) rotateX(0deg) translateY(-8px) scale(1.05)}
+.sec-btn.active{background:#c81e1e;color:#fff}
+.sec-btn .e{font-size:45px}.sec-btn b{font-size:20px;display:block;margin:5px 0}.sec-btn span{font-size:13px;color:#666}
+.sec-btn.active span{color:#ffe9a8}
+.grades{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:15px 0}
+.grades button{padding:10px 18px;border:none;border-radius:25px;background:#eee;font-weight:900;cursor:pointer;font-size:15px}
+.grades button.active{background:#c81e1e;color:#fff}
+.search{width:100%;padding:13px;border-radius:25px;border:2px solid #c81e1e;font-size:16px;margin-bottom:15px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.book{background:#fff;border:2px solid #FFD700;border-radius:18px;padding:14px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.12);transition:.3s;transform-style:preserve-3d}
+.book:hover{transform:perspective(700px) rotateX(8deg) rotateY(-8deg) translateY(-8px) scale(1.03);box-shadow:0 18px 30px rgba(0,0,0,.25)}
+.book h3{color:#c81e1e;font-size:17px}.book .ser{color:#666;font-size:14px}
+.book .pr{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.book .pr a{background:#c81e1e;color:#fff;text-decoration:none;padding:8px 10px;border-radius:20px;font-weight:900;font-size:13px;flex:1}
+.location{background:#FFD700;color:#8b0000;text-align:center;padding:22px;border-radius:20px;margin:20px auto;max-width:1050px}
+.btns{position:fixed;bottom:20px;left:20px;right:20px;display:flex;gap:10px;justify-content:center;z-index:99}
+.btn{padding:14px 22px;border-radius:50px;font-weight:900;text-decoration:none;font-size:17px;box-shadow:0 10px 25px rgba(0,0,0,.5);text-align:center;flex:1;max-width:320px}
+.whats{background:#25D366;color:#fff}.call{background:#fff;color:#c81e1e}
+footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-bottom:90px}
+@media(max-width:700px){.logo{font-size:34px}.hero h1{font-size:24px}.sec-btn{width:48%}}
+.welcome-3d{position:fixed;top:15px;left:50%;transform:translateX(-50%) perspective(600px) rotateX(10deg);z-index:999;background:linear-gradient(145deg,#fff,#ffe5e5);color:#c81e1e;padding:12px 28px;border-radius:50px;font-size:20px;font-weight:900;box-shadow:0 10px 0 #7a0000, 0 20px 30px rgba(0,0,0,.5);animation:welcomeIn 0.7s ease, float3d 1.2s ease-in-out infinite alternate, hideWelcome 0.5s ease 4s forwards;white-space:nowrap;border:2px solid #FFD700}
+@keyframes welcomeIn{from{top:-80px;opacity:0}to{top:15px;opacity:1}}
+@keyframes float3d{from{transform:translateX(-50%) perspective(600px) rotateX(10deg) translateY(0)}to{transform:translateX(-50%) perspective(600px) rotateX(10deg) translateY(-6px)}}
+@keyframes hideWelcome{to{opacity:0;top:-80px;visibility:hidden}}
 </style>
 </head>
 <body>
-<header>
-<h1>📚 مكتبة النجاح</h1>
-<div class="welcome">أهلاً بيك في مكتبة النجاح ❤️<br>هنا هتلاقي كل الكشاكيل والكتب الخارجية لكل السنين، بأحسن سعر<br>اختار السنة بتاعتك، واختار الكتاب، ودوس على السعر وهيوصلك واتساب على طول</div>
-<a class="wa" href="https://wa.me/201102357384">اطلب واتساب 01102357384</a>
-</header>
-<div class="search"><input id="q" oninput="filter()" placeholder="ابحث باسم المادة أو السلسلة..."></div>
-<div class="tabs" id="tabs"></div>
-<div class="grade" id="list"></div>
-<footer>مكتبة النجاح - واتساب 01102357384</footer>
-<a class="float" href="https://wa.me/201102357384">واتساب 💬</a>
+<div class="welcome-3d">👋 أهلا بيكم في مكتبة النجاح ❤️</div>
+<header><div class="logo">📚 مكتبة النجاح</div><div class="subtitle">قرية أفوه - مركز الواسطى - بني سويف</div></header>
+<div class="marquee">🔥 أسعار ممتازة 🔥 طباعة على أجمل وجه 🔥 خصم للطلاب 🔥 بجانب المدرسة الإعدادية في أفوه 🔥</div>
+<div class="hero"><h1>كل اللي محتاجه للدراسة و الشغل <br><span>في مكان واحد و بأسعار ممتازة</span></h1><p>طباعة على أجمل وجه - تصوير - أدوات مدرسية - مستلزمات مكتبية - خدمات طلاب</p><div class="badges"><span class="badge">✅ أسعار ممتازة</span><span class="badge">🖨️ طباعة فاخرة</span><span class="badge">⚡ تسليم سريع</span><span class="badge">📍 جنب المدرسة الإعدادية</span></div></div>
+<div class="cards">
+<div class="card"><div class="emoji">🖨️</div><h3>طباعة و تصوير</h3><p>طباعة أبيض و أسود و ألوان، مذكرات، ملازم، أبحاث، CV، و طباعة صور</p><div class="price">اطبع و وفر - خصم للكميات</div></div>
+<div class="card"><div class="emoji">✏️</div><h3>أدوات مدرسية</h3><p>كشاكيل، كراسات، أقلام، ألوان، شنط، و كل مستلزمات المدرسة</p><div class="price">تشكيلة كاملة و أسعار الجملة</div></div>
+<div class="card"><div class="emoji">🎨</div><h3>تصميم و خدمات</h3><p>تصميم أغلفة مذكرات، بوسترات، دعوات أفراح، كروت، و طباعة صور</p><div class="price">تصميم مجاني مع الطباعة</div></div>
+</div>
+
+<!-- قسم الكتب والاسعار -->
+<div class="section">
+<h2>📚 الكتب الخارجية - اختار القسم</h2>
+<p class="sub">دوس على القسم، هيفتحلك المراحل بتاعته 3D، اختار السنة وهتلاقي كل الكتب بأسعارها</p>
+<div class="sections" id="sections"></div>
+<div class="grades" id="grades"></div>
+<input class="search" id="q" oninput="render()" placeholder="ابحث باسم المادة أو السلسلة...">
+<div id="list"></div>
+</div>
+
+<div class="location"><h2>📍 العنوان</h2><p style="font-size:19px;font-weight:800;margin-top:8px">قرية أفوه - مركز الواسطى - بني سويف<br>بجانب المدرسة الإعدادية مباشرة</p><p style="margin-top:10px;font-weight:700">مواعيد العمل: من 8 صباحا لـ 11 مساءا - كل يوم | 📞 01102357384</p></div>
+<div class="btns"><a class="btn whats" href="https://wa.me/201102357384?text=السلام%20عليكم%20مكتبة%20النجاح%20عايز%20اطلب" target="_blank">💬 واتساب</a><a class="btn call" href="tel:01102357384">📞 اتصل بينا</a></div>
+<footer>© 2026 مكتبة النجاح - أفوه | صُمم بحب لخدمة أهل القرية</footer>
 <script>
 const WA="https://wa.me/201102357384?text="+encodeURIComponent("أهلاً بيك في مكتبة النجاح ❤️ عايز اطلب: ");
 const D=[
+["KG1","كي جي","كراسة تلوين",35,25],["KG1","كي جي","كتاب تأسيس عربي",60,45],["KG1","كي جي","كتاب تأسيس انجليزي",60,45],["KG1","كي جي","كتاب تأسيس حساب",55,40],["KG1","كي جي","كشكول رسم",40,30],
 ["1ب","الأبرار","قواعد نحوية",75,50],["1ب","الأبرار","لغة عربية قواعد",45,35],
 ["1ب","الأستاذ","رياضة",120,75],["1ب","الأستاذ","لغة عربية",120,75],
 ["1ب","الأضواء","جيم",100,70],["1ب","الأضواء","رياضة",100,65],["1ب","الأضواء","لغة عربية",110,70],
@@ -102,30 +141,33 @@ const D=[
 ["3ث","التفوق","أحياء",170,110],["3ث","التفوق","أحياء شرح",180,120],["3ث","التفوق","فيزياء أسئلة",270,170],["3ث","التفوق","كيمياء أسئلة",285,180],
 ["3ث","الدليل","أحياء",165,110],["3ث","العمالقة","انجليزي",200,120]
 ];
-let cur="الكل";
-let grades=["الكل","1ب","2ب","3ب","4ب","5ب","6ب","1ع","2ع","3ع","1ث","2ث","3ث"];
-let tabs=document.getElementById("tabs");
-grades.forEach(g=>{
- let b=document.createElement("button"); b.textContent=g=="الكل"?"الكل":g;
- b.onclick=()=>{cur=g; document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active")); b.classList.add("active"); render(); };
- if(g=="الكل") b.classList.add("active");
- tabs.appendChild(b);
-});
+const SECTIONS=[
+{id:"kg",name:"كي جي وان",emoji:"🧒",desc:"تأسيس وتلوين",grades:["KG1"]},
+{id:"prim",name:"الابتدائي",emoji:"📚",desc:"من 1ب لـ 6ب",grades:["1ب","2ب","3ب","4ب","5ب","6ب"]},
+{id:"prep",name:"الاعدادي",emoji:"📖",desc:"من 1ع لـ 3ع",grades:["1ع","2ع","3ع"]},
+{id:"sec",name:"الثانوي",emoji:"🎓",desc:"من 1ث لـ 3ث",grades:["1ث","2ث","3ث"]},
+];
+let curSec="prim", curGrade="1ب";
+function drawSections(){
+ document.getElementById("sections").innerHTML=SECTIONS.map(s=>`<div class="sec-btn ${s.id==curSec?'active':''}" onclick="selectSec('${s.id}')"><div class="e">${s.emoji}</div><b>${s.name}</b><span>${s.desc} - دوس هنا</span></div>`).join("");
+}
+function selectSec(id){curSec=id;let s=SECTIONS.find(x=>x.id==id);curGrade=s.grades[0];drawSections();drawGrades();render();}
+function drawGrades(){
+ let s=SECTIONS.find(x=>x.id==curSec);
+ document.getElementById("grades").innerHTML=s.grades.map(g=>`<button class="${g==curGrade?'active':''}" onclick="selectGrade('${g}')">${g}</button>`).join("");
+}
+function selectGrade(g){curGrade=g;drawGrades();render();}
 function render(){
  let q=(document.getElementById("q").value||"").trim();
- let html=""; let groups={};
- D.forEach(d=>{ if(cur!="الكل" && d[0]!=cur) return; if(q && !(d[1]+d[2]+d[0]).includes(q)) return; (groups[d[0]]=groups[d[0]]||[]).push(d); });
- for(let g in groups){
-  html+=`<h2>${g}</h2><div class="grid">`;
-  groups[g].forEach(d=>{
-   html+=`<div class="card"><h3>${d[2]}</h3><div class="series">${d[1]}</div><div class="price"><a href="${WA}${encodeURIComponent(d[0]+" - "+d[1]+" - "+d[2]+" طولي")}">طولي<br>${d[3]} ج</a><a href="${WA}${encodeURIComponent(d[0]+" - "+d[1]+" - "+d[2]+" عرضي")}">عرضي<br>${d[4]} ج</a></div></div>`;
-  });
-  html+=`</div>`;
- }
- document.getElementById("list").innerHTML=html||"<p style='text-align:center'>مفيش نتيجة</p>";
+ let list=D.filter(d=>d[0]==curGrade && (!q || (d[1]+d[2]).includes(q)));
+ let html=`<h3 style="text-align:center;color:#c81e1e;margin-bottom:12px">كتب ${curGrade}</h3><div class="grid">`;
+ list.forEach(d=>{
+  html+=`<div class="book"><h3>${d[2]}</h3><div class="ser">${d[1]}</div><div class="pr"><a href="${WA}${encodeURIComponent(d[0]+" - "+d[1]+" - "+d[2]+" طولي")}">طولي<br>${d[3]} ج</a><a href="${WA}${encodeURIComponent(d[0]+" - "+d[1]+" - "+d[2]+" عرضي")}">عرضي<br>${d[4]} ج</a></div></div>`;
+ });
+ html+=`</div>`; if(!list.length) html="<p style='text-align:center'>مفيش نتيجة</p>";
+ document.getElementById("list").innerHTML=html;
 }
-function filter(){render();}
-render();
+drawSections();drawGrades();render();
 </script>
 </body>
 </html>
