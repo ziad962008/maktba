@@ -7,8 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
-body{background:linear-gradient(270deg,#3a0000,#8b0000,#c81e1e,#FFD700,#8b0000);background-size:400% 400%;animation:bgMove 8s ease infinite;color:#fff;overflow-x:hidden}
-@keyframes bgMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+body{background:linear-gradient(135deg,#3a0000,#8b0000,#c81e1e);color:#fff;overflow-x:hidden}
 header{padding:20px;text-align:center}
 .logo{font-size:46px;font-weight:900;color:#fff;text-shadow:0 0 20px #FFD700,0 10px 30px rgba(0,0,0,.5)}
 .subtitle{font-size:18px;color:#ffe5e5}
@@ -53,10 +52,32 @@ header{padding:20px;text-align:center}
 .whats{background:#25D366;color:#fff}.call{background:#fff;color:#c81e1e}
 footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-bottom:140px}
 @media(max-width:700px){.logo{font-size:34px}.hero h1{font-size:24px}.sec-btn{width:48%}}
-/* التعبان اللي في الصورة - بيتحرك في الموقع */
-.snake-img{position:fixed;top:0;left:10px;width:160px;z-index:9999;pointer-events:none;mix-blend-mode:screen;filter:drop-shadow(0 0 15px #00ccff);animation:snakeReal 10s linear infinite;transition:top .5s,left .5s}
+/* التعبان اللي في الصورة - بيتحرك زي الحقيقي - بيتلوى */
+.snake-img{position:fixed;top:0;left:10px;width:160px;z-index:9999;pointer-events:none;mix-blend-mode:screen;filter:drop-shadow(0 0 15px #00ccff);animation:snakeSlither 12s ease-in-out infinite;transition:top .5s,left .5s}
 .snake-img.wrapping{animation:snakeWrap 1.6s linear infinite !important;width:220px}
-@keyframes snakeReal{0%{top:-60px;left:5%}10%{left:85%}20%{top:20%;left:5%}30%{left:85%}40%{top:40%;left:5%}50%{left:85%}60%{top:60%;left:5%}70%{left:85%}80%{top:80%;left:5%}90%{left:85%}100%{top:110%;left:5%}}
+@keyframes snakeSlither{
+0%{top:-80px;left:5%;transform:rotate(0deg) skewX(0deg)}
+5%{left:20%;transform:rotate(15deg) skewX(10deg)}
+10%{left:35%;transform:rotate(-15deg) skewX(-10deg)}
+15%{left:50%;transform:rotate(15deg) skewX(10deg)}
+20%{left:65%;transform:rotate(-15deg) skewX(-10deg)}
+25%{left:80%;transform:rotate(20deg) skewX(12deg)}
+30%{top:15%;left:65%;transform:rotate(160deg) skewX(-12deg)}
+35%{left:50%;transform:rotate(195deg) skewX(10deg)}
+40%{left:35%;transform:rotate(165deg) skewX(-10deg)}
+45%{left:20%;transform:rotate(195deg) skewX(10deg)}
+50%{top:35%;left:5%;transform:rotate(0deg) skewX(-12deg)}
+55%{left:20%;transform:rotate(-15deg) skewX(10deg)}
+60%{left:40%;transform:rotate(15deg) skewX(-10deg)}
+65%{left:60%;transform:rotate(-15deg) skewX(10deg)}
+70%{top:55%;left:80%;transform:rotate(20deg) skewX(-12deg)}
+75%{left:60%;transform:rotate(160deg) skewX(12deg)}
+80%{left:40%;transform:rotate(195deg) skewX(-10deg)}
+85%{left:20%;transform:rotate(165deg) skewX(10deg)}
+90%{top:75%;left:5%;transform:rotate(0deg) skewX(-10deg)}
+95%{left:30%;transform:rotate(-15deg) skewX(10deg)}
+100%{top:110%;left:10%;transform:rotate(0deg) skewX(0deg)}
+}
 @keyframes snakeWrap{0%{transform:translate(-110px,-80px) rotate(0deg) scale(1.3)}25%{transform:translate(110px,-80px) rotate(90deg) scale(1.3)}50%{transform:translate(110px,80px) rotate(180deg) scale(1.3)}75%{transform:translate(-110px,80px) rotate(270deg) scale(1.3)}100%{transform:translate(-110px,-80px) rotate(360deg) scale(1.3)}}
 .welcome-3d{position:fixed;top:15px;left:50%;transform:translateX(-50%) perspective(600px) rotateX(10deg);z-index:999;background:linear-gradient(145deg,#fff,#ffe5e5);color:#c81e1e;padding:12px 28px;border-radius:50px;font-size:20px;font-weight:900;box-shadow:0 10px 0 #7a0000, 0 20px 30px rgba(0,0,0,.5);animation:welcomeIn 0.7s ease, float3d 1.2s ease-in-out infinite alternate, hideWelcome 0.5s ease 4s forwards;white-space:nowrap;border:2px solid #FFD700}
 @keyframes welcomeIn{from{top:-80px;opacity:0}to{top:15px;opacity:1}}
@@ -78,6 +99,7 @@ footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-botto
 <div style="background:#FFD700;color:#8b0000;padding:15px 35px;border-radius:50px;font-weight:900;font-size:20px;margin-top:25px;box-shadow:0 10px 25px rgba(0,0,0,.4)">دوس هنا للدخول 🔊</div>
 <div style="color:#fff;margin-top:15px">دوس وهتسمع صوت الترحيب</div>
 </div>
+<audio id="welcomeAudio" src="https://translate.google.com/translate_tts?ie=UTF-8&q=%D8%A3%D9%87%D9%84%D8%A7%20%D8%A8%D9%8A%D9%83%D9%85%20%D9%81%D9%8A%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD%20%D9%86%D9%88%D8%B1%D8%AA%D9%88%D9%86%D8%A7&tl=ar&client=tw-ob" preload="auto"></audio>
 <img src="snake.jpg" class="snake-img" id="snake">
 <div class="welcome-3d">👋 أهلا بيكم في مكتبة النجاح ❤️</div>
 <header><div class="logo">📚 مكتبة النجاح</div><div class="subtitle">قرية أفوه - مركز الواسطى - بني سويف</div></header>
@@ -121,13 +143,16 @@ footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-botto
 let saidWelcome = false;
 function enterSite(){
   document.getElementById("enterScreen").style.display = "none";
-  saidWelcome = false;
-  window.speechSynthesis.cancel();
-  let u = new SpeechSynthesisUtterance("أهلا بيكم في مكتبة النجاح، نورتونا");
-  u.lang = "ar-EG";
-  u.rate = 0.9;
-  u.volume = 1;
-  window.speechSynthesis.speak(u);
+  let a = document.getElementById("welcomeAudio");
+  if(a){
+    a.volume = 1;
+    a.currentTime = 0;
+    a.play().catch(()=>{
+      let u = new SpeechSynthesisUtterance("أهلا بيكم في مكتبة النجاح، نورتونا");
+      u.lang = "ar-EG";
+      window.speechSynthesis.speak(u);
+    });
+  }
 }
 function sayWelcome(){
  if(saidWelcome) return; saidWelcome = true;
@@ -275,4 +300,4 @@ function render(){
 drawSections();drawGrades();render();
 </script>
 </body>
-</html>
+  </html>
