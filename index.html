@@ -52,9 +52,8 @@ header{padding:20px;text-align:center}
 .whats{background:#25D366;color:#fff}.call{background:#fff;color:#c81e1e}
 footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-bottom:140px}
 @media(max-width:700px){.logo{font-size:34px}.hero h1{font-size:24px}.sec-btn{width:48%}}
-/* التعبان اللي في الصورة - بيتحرك زي الحقيقي - بيتلوى */
-.snake-img{position:fixed;top:0;left:10px;width:160px;z-index:9999;pointer-events:none;mix-blend-mode:screen;filter:drop-shadow(0 0 15px #00ccff);animation:snakeSlither 12s ease-in-out infinite;transition:top .5s,left .5s}
-.snake-img.wrapping{animation:snakeWrap 1.6s linear infinite !important;width:220px}
+.snake-img{position:fixed;top:0;left:10px;z-index:9999;pointer-events:none;font-size:60px;filter:drop-shadow(0 0 15px #00ccff) drop-shadow(0 0 25px #fff);animation:snakeSlither 12s ease-in-out infinite;transition:top .5s,left .5s}
+.snake-img.wrapping{animation:snakeWrap 1.6s linear infinite !important;font-size:80px}
 @keyframes snakeSlither{
 0%{top:-80px;left:5%;transform:rotate(0deg) skewX(0deg)}
 5%{left:20%;transform:rotate(15deg) skewX(10deg)}
@@ -99,8 +98,8 @@ footer{text-align:center;padding:20px;color:#ffb3b3;font-size:14px;padding-botto
 <div style="background:#FFD700;color:#8b0000;padding:15px 35px;border-radius:50px;font-weight:900;font-size:20px;margin-top:25px;box-shadow:0 10px 25px rgba(0,0,0,.4)">دوس هنا للدخول 🔊</div>
 <div style="color:#fff;margin-top:15px">دوس وهتسمع صوت الترحيب</div>
 </div>
-<audio id="welcomeAudio" src="https://translate.google.com/translate_tts?ie=UTF-8&q=%D8%A3%D9%87%D9%84%D8%A7%20%D8%A8%D9%8A%D9%83%D9%85%20%D9%81%D9%8A%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD%20%D9%86%D9%88%D8%B1%D8%AA%D9%88%D9%86%D8%A7&tl=ar&client=tw-ob" preload="auto"></audio>
-<img src="snake.jpg" class="snake-img" id="snake">
+<audio id="welcomeAudio" src="welcome.mp3" preload="auto"></audio>
+<div class="snake-img" id="snake">🐍</div>
 <div class="welcome-3d">👋 أهلا بيكم في مكتبة النجاح ❤️</div>
 <header><div class="logo">📚 مكتبة النجاح</div><div class="subtitle">قرية أفوه - مركز الواسطى - بني سويف</div></header>
 <div class="marquee">🔥 أسعار طباعة ممتازة 🔥 طباعة على أجمل وجه 🔥 خصم للطلاب 🔥 بجانب المدرسة الإعدادية في أفوه 🔥</div>
@@ -148,8 +147,9 @@ function enterSite(){
     a.volume = 1;
     a.currentTime = 0;
     a.play().catch(()=>{
-      let u = new SpeechSynthesisUtterance("أهلا بيكم في مكتبة النجاح، نورتونا");
+      let u = new SpeechSynthesisUtterance("أَهْلًا بِيكُمْ فِي مَكْتَبَةِ النَّجَاح، نَوَّرْتُونَا");
       u.lang = "ar-EG";
+      u.rate = 0.75;
       window.speechSynthesis.speak(u);
     });
   }
@@ -157,8 +157,8 @@ function enterSite(){
 function sayWelcome(){
  if(saidWelcome) return; saidWelcome = true;
  if('speechSynthesis' in window){
-   let u = new SpeechSynthesisUtterance("أهلا بيكم في مكتبة النجاح، نورتونا");
-   u.lang = "ar-EG"; u.rate = 0.9; u.pitch = 1; u.volume = 1;
+   let u = new SpeechSynthesisUtterance("أَهْلًا بِيكُمْ فِي مَكْتَبَةِ النَّجَاح، نَوَّرْتُونَا");
+   u.lang = "ar-EG"; u.rate = 0.75; u.pitch = 1; u.volume = 1;
    window.speechSynthesis.speak(u);
  }
 }
@@ -300,4 +300,4 @@ function render(){
 drawSections();drawGrades();render();
 </script>
 </body>
-  </html>
+</html>
